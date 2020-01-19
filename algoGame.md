@@ -4,7 +4,7 @@
 
 - public void insertRobots(game_service game, graph gg, int NumOfRobots)- this method is when the mode is automated and this function responsible to make the movement of the robots. The function puts the robots close to the fruits, goes over all the fruits and checks what is the fruit with the highest value and next to it puts in a robot.
 
-- public int nextNode(game_service game,graph g, int src)- This method gets a game,graph and a starting point and helps direct a robot to his next destination. 
+- public int nextNode(game_service game,graph g, int src)- This method gets a game,graph and a starting point and helps direct a robot to his next destination with the use of fruitLocation method. 
 
 - public void moveRobotsManual(game_service game, graph gg,Point3D location,int currentRobot)- this method is when the mode is manualed. In manual mode, the player enters which robot he wants to move with and presses the fruit he wants the robot to collect.
 
