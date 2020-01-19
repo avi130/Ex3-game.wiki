@@ -44,4 +44,6 @@
 
 - public double getSpeed(robots x) -setter for the speed attribute of the robot.
 
+- public void setGui_location(double x, double y) - setter for the gui location.
+
 
