@@ -1,11 +1,11 @@
 
 **Fruit attributes:**
 
-- pos(=Position)
+- pos(=Position) 3D point.
 
 - Value
 
-- Type(Apple/Banana)
+- Type(Apple/Banana) - represent by 1/-1
 
 **Fruit operations:**
 
