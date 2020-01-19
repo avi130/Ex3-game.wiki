@@ -4,6 +4,7 @@
 **MyGameGUI operations:**
 
 - public MyGameGUI()- Default constructor.
+This method performs all the properties of the game. in this function selects the level in which the player wants to play, which game mode he wants to play (auto / manual), the robots selection and more.
 
 - public void paint (Graphics g) - Draws the graph. Paint GUI, BufferedImage, Graphics2D- these variables are used for double buffering that disable frame flickering.
 
