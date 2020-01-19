@@ -1,6 +1,8 @@
-This class preform the Graph_Algo in picture
-the MyGameGUI opens a window with a drawing of the game.
-MyGameGUI operations:
+**This class preform the Graph_Algo in picture**
+**the MyGameGUI opens a window with a drawing of the game.**
+
+**MyGameGUI operations:**
+
 - public MyGameGUI(): Default constructor.
 - public void paint (Graphics g)
 - public void paintComponents(Graphics g)
