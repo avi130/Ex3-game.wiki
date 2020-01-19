@@ -20,3 +20,20 @@
 - public void mouseExited(MouseEvent arg0) - not used. 
 
 
+
+## image examples from the game:
+
+
+
+![](https://i.imgur.com/8dsMn1o.png)
+
+![](https://i.imgur.com/ksmT6I9.png)
+
+![](https://i.imgur.com/6HJbxae.png)
+
+![](https://i.imgur.com/6Ul5PNt.png)
+
+![](https://i.imgur.com/ZJuNFky.png)
+
+
+
