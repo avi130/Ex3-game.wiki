@@ -5,7 +5,7 @@
 
 - public MyGameGUI()- Default constructor.
 
-- public void paint (Graphics g) - Paint GUI, BufferedImage, Graphics2D- these variables are used for double buffering that disable frame flickering.
+- public void paint (Graphics g) - Draws the graph. Paint GUI, BufferedImage, Graphics2D- these variables are used for double buffering that disable frame flickering.
 
 - public void paintComponents(Graphics g)- the method Draws the game using the previous function and the fruits and robots using their coordinates.
 
