@@ -7,7 +7,7 @@
 
 - public void paint (Graphics g) - Draws the graph. Paint GUI, BufferedImage, Graphics2D- these variables are used for double buffering that disable frame flickering.
 
-- public void paintComponents(Graphics g)- the method Draws the whole game using the previous function and the fruits and robots using their coordinates.
+- public void paintComponents(Graphics g)- the method draws the whole game using the previous function and the fruits and robots using their coordinates.
 
 - public void mousePressed(MouseEvent e) - this method is when the mode is manualed.The player clicks on a particular robot to move it in the game in manual mode and the function takes the id of this particular robot.
 
