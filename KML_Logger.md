@@ -1,10 +1,10 @@
 **represent a KML_Logger object that creates a KML file for each game.**
 
-**this class responsible to create 24 kml files. The file can be loaded to google earth and view the game course in a specific level. The kml relevant only for auto game.**
+**this class responsible to create 24 kml files. The file can be loaded to google earth and view the game course in a specific level.**
 
 **KML attributes:**
 
-- stage
+- level
 
 - StringBuilder 
 
