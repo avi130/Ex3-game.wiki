@@ -2,7 +2,7 @@
 
 - public  List<node_data> fruitLocation(game_service game, graph gg,int src) - this method goes over all the fruits one by one and by the distance knows which edge the fruit is located and the function will return the fruit that is on the closest edge.
 
-- public void insertRobots(game_service game, graph gg, int NumOfRobots)- this method is when the mode is automated. The function puts the robots close to the fruits, goes over all the fruits and checks what is the fruit with the highest value and next to it puts in a robot.
+- public void insertRobots(game_service game, graph gg, int NumOfRobots)- this method is when the mode is automated and this function responsible to make the movement of the robots. The function puts the robots close to the fruits, goes over all the fruits and checks what is the fruit with the highest value and next to it puts in a robot.
 
 - public int nextNode(game_service game,graph g, int src)- This method gets a game,graph and a starting point and finds the next step for the robot.
 
