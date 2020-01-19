@@ -1,23 +1,24 @@
-Robot attributes:
-id
+**Robot attributes:**
 
-value- represent the sum of collecting fruit values in the game.
+- id
 
-src- the source node that the robot is on it.
+- value- represent the sum of collecting fruit values in the game.
 
-dest- the destination node that the robot is moving to.
+- src- the source node that the robot is on it.
 
-pos- position.
+- dest- the destination node that the robot is moving to.
 
-speed- robot's speed, increases during the game when the robot collects fruits.
+- pos- position.
 
-Robot operations:
+- speed- robot's speed, increases during the game when the robot collects fruits.
 
-public robots(int id, int speed, int src, int dest, Point3D pos, double value) - Constructor.
+**Robot operations:**
 
-public LinkedList<Integer> robotsInfo(game_service game, graph p)- The function gets a game and a graph and returns a linked list containing all the information about the fruits.
+public robots(int id, int speed, int src, int dest, Point3D pos, double value) - copy constructor according to the given values for id, speed, src, dest, pos and value.
 
-public void locate(double xmin, double ymin, double ymax, double xmax, LinkedList<Integer> a, game_service game) -
+public robots(String jsonSTR)-Constructor init robots attributes from a JSON string input.
+
+public LinkedList<Integer> robotsInfo(game_service game, graph p)- The function gets a game and a graph and returns a linked list containing all the information about the robots. The function converts the coordinates of the x and y values ​​of the robots from STDraw to jframe and adds to the list according to the values ​​in the following order: first x, then y, and id.
 
 public int getID(robots x)-Getter for the id attribute of the robot.
 
