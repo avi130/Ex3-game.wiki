@@ -2,13 +2,13 @@
 
 - id
 
-- value- represent the sum of collecting fruit values in the game.
+- value- represent the sum of collecting fruit values in the game by paticular robot.
 
 - src- the source node that the robot is on it.
 
 - dest- the destination node that the robot is moving to.
 
-- pos- position.
+- pos- (=position) 3D point.
 
 - speed- robot's speed, increases during the game when the robot collects fruits.
 
