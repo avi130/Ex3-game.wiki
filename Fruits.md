@@ -1,7 +1,7 @@
 
 **Fruit attributes:**
 
-- pos(=positioin)
+- pos(=Position)
 
 - Value
 
