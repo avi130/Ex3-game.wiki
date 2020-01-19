@@ -10,4 +10,3 @@
 
 - public void moveRobots(game_service game, graph gg) - this method is when the mode is automated . The function relies on the nextNode function in order to move the robot to its next destination.
 
--
