@@ -18,15 +18,25 @@
 **- our results to the difficult levels:**
 
 level 0 - 147
+
 level 1 - 538
+
 level 3 - 807
+
 level 5 - 723
+
 level 9 - 510
+
 level 11 - 1478
+
 level 13 - 310
+
 level 16 - 259
+
 level 19 - 287
+
 level 20 - 223
+
 level 23 - 1152
 
 
